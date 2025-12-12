@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>christmas-tree</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+<audio id="bgm" src="/music.mp3" loop hidden></audio>
+
+    <script>
+      // 浏览器策略：必须有用户交互才能播放声音
+      // 这里的逻辑是：监听用户的第一次点击，一旦点击，就开始播放音乐
+      function playMusic() {
+        var audio = document.getElementById('bgm');
+        if (audio.paused) {
+          audio.play().catch(function(error) {
+            console.log("播放失败，可能是浏览器限制:", error);
+          });
+        }
+        // 播放成功后，移除监听，防止重复触发
+        document.body.removeEventListener('click', playMusic);
+        document.body.removeEventListener('touchstart', playMusic);
+      }
+
+      // 监听鼠标点击和手机触摸
+      document.body.addEventListener('click', playMusic);
+      document.body.addEventListener('touchstart', playMusic);
+    </script>
+  </body>
+</html>
