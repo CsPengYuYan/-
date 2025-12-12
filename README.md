@@ -5,10 +5,12 @@
 这个项目不仅仅是一棵树，它是一个承载记忆的交互式画廊。成百上千个粒子、璀璨的彩灯和悬浮的拍立得照片共同组成了一棵奢华的圣诞树。用户可以通过手势控制树的形态（聚合/散开）和视角旋转，体验电影级的视觉盛宴。
 
 感谢原项目https://github.com/moleculemmeng020425/christmas-tree，本项目基于原项目二次优化，增加功能：
+
 1.点击自动播放bmg
 2.点击图片放大观看
 3.框架本地化（解决运行环境需要科学上网的问题）
 4.....
+
 <img width="1916" height="985" alt="image" src="https://github.com/user-attachments/assets/c6c67304-dc9d-49ac-985a-7e3024b990a4" />
 
 ## ✨ 核心特性
